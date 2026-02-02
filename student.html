@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body { font-family: Arial; background:#f2f2f2; }
+        .container {
+            width: 40%; margin: auto; background: white;
+            padding: 20px; margin-top: 40px; border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        input, select {
+            width: 100%; padding: 8px; margin: 6px 0;
+            border: 1px solid #ccc; border-radius: 4px;
+        }
+        h2 { text-align: center; }
+        button {
+            background: #0084ff; color: white; padding: 10px;
+            border: none; width: 100%; border-radius: 5px;
+            font-size: 16px; cursor: pointer;
+        }
+        table { width: 100%; margin-top: 20px; border-collapse: collapse; }
+        th, td { border: 1px solid black; padding: 8px; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Course</label>
+        <select>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>BSc</option>
+            <option>BA</option>
+        </select>
+
+        <button>Submit</button>
+    </form>
+
+    <h3>Sample Student List</h3>
+    <table>
+        <tr><th>Name</th><th>Course</th></tr>
+        <tr><td>John</td><td>BCA</td></tr>
+        <tr><td>Mary</td><td>BBA</td></tr>
+    </table>
+</div>
+</body>
+</html>
